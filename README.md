@@ -24,7 +24,6 @@ Estudiante de **3.º del Grado en Informática Industrial y Robótica (GIIROB)**
 
 Me apasiona conectar el mundo físico con el software: desde la programación a bajo nivel de microcontroladores y la simulación de células robotizadas, hasta la arquitectura de comunicaciones industriales multiprotocolo y el desarrollo de interfaces de supervisión en tiempo real.
 
-- 🔭 **Actualmente trabajando en:** Sistemas embebidos con **ESP32-S3**, células robotizadas en **RoboDK** e interfaces HMI en **Qt 6 (QML/C++)**.
 - ⚙️ **Áreas de interés:** Automatización industrial, robótica manipuladora y móvil (AGV), IoT/IIoT, visión artificial e inteligencia artificial.
 - 🎯 **Próximos objetivos:** Prácticas curriculares en empresa y movilidad internacional **Erasmus+**.
 
@@ -78,8 +77,8 @@ Me apasiona conectar el mundo físico con el software: desde la programación a 
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
+<img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mlaarc&theme=tokyonight" />
+<img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mlaarc&theme=tokyonight" />
 
 </div>
 
@@ -88,11 +87,11 @@ Me apasiona conectar el mundo físico con el software: desde la programación a 
 ### 📫 Contacto
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tu-usuario-linkedin/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/search/results/all/?keywords=Marc%20Mart%C3%AD%20Ochaita" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:tu.correo@ejemplo.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="https://mail.google.com/mail/?view=cm&to=marcxeresa@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
 
